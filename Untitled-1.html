@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lost & Found</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Lost & Found Website</h1>
+    <p>Welcome! Report lost or found items here.</p>
+
+    <!-- Lost Items Section -->
+    <button id="postButton">Post Lost Item</button>
+
+    <div id="formContainer" style="display:none;">
+        <h2>Post a Lost Item</h2>
+        <form id="lostItemForm">
+            <input type="text" id="itemName" placeholder="Item Name" required><br>
+            <input type="text" id="itemDescription" placeholder="Description" required><br>
+            <input type="file" id="itemImage" accept="image/*"><br>
+            <input type="text" id="itemLocation" placeholder="Location" required><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <h2>Submitted Lost Items</h2>
+    <div id="itemsContainer"></div>
+
+    <hr>
+
+    <!-- Found Items Section -->
+    <button id="postFoundButton">Post Found Item</button>
+
+    <div id="foundFormContainer" style="display:none;">
+        <h2>Post a Found Item</h2>
+        <form id="foundItemForm">
+            <input type="text" id="foundName" placeholder="Item Name" required><br>
+            <input type="text" id="foundDescription" placeholder="Description" required><br>
+            <input type="file" id="foundImage" accept="image/*"><br>
+            <input type="text" id="foundLocation" placeholder="Location" required><br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <h2>Submitted Found Items</h2>
+    <div id="foundItemsContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
